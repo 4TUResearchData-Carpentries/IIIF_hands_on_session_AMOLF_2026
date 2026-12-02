@@ -4,6 +4,10 @@
 
 [https://edu.nl/68cfc](https://edu.nl/68cfc)
 
+## Toy dataset
+
+[https://edu.nl/3bdn4](https://edu.nl/3bdn4)
+
 ## Slides
 
 Slides are found [here](https://4turesearchdata-carpentries.github.io/IIIF_hands_on_session_AMOLF_2026/slides/iiif-4tu-introduction.html#/make-your-image-datasets-easier-to-view-and-reuse)  
