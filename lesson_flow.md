@@ -1,0 +1,5 @@
+- Introduce myself
+- short description of 4TU.RD
+- start presentation 
+- Do hands on session 1 : https://hackmd.io/Wa-YbvSqT4KIgPjP5wZZXg?both#Hands-on-session-1-View-explore-and-edit-deposited-microscopy-images
+- Do hands on session 2: Open the binder and follow the iiif_uv_workshop/IIIF_microscopy_live_coding.ipynb
